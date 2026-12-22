@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "InLottery",
-  "description": "Smart lottery ticket filler for Caixa Loterias Online. Automatically fill your lottery games with ease.",
+  "description": "Preencha automaticamente seus jogos nas Loterias Caixa Online. Mega-Sena, Lotofácil, Quina e mais. Não oficial.",
   "version": "3.0.1",
   "icons": {
     "48": "icon48.png",
@@ -17,7 +17,6 @@
   },
   "permissions": [
     "scripting",
-    "tabs",
     "activeTab"
   ],
   "background": {
